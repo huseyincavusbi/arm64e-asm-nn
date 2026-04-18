@@ -1,0 +1,5 @@
+*.pdf
+xor_nn
+nn_m4
+*.o
+.DS_Store
